@@ -1,0 +1,40 @@
+# SAMPLE roster for the next season. The team and lineup are made up
+# (well-known players, not a real league). `mn espn-sync --out <file>` writes
+# this same format from a real ESPN team; point it at a file that is not
+# committed, because a synced roster overwrites this one.
+#
+# K and DST are omitted — the model does not cover them.
+
+season: 2026
+team_name: Example United   # fictional; the loader ignores it
+
+slots:
+  counts:
+    QB: 1
+    RB: 2
+    WR: 2
+    TE: 1
+  flex: 1
+  flex_positions: [RB, WR, TE]
+
+starters:
+  - Lamar Jackson
+  - Bijan Robinson
+  - Jahmyr Gibbs
+  - Justin Jefferson
+  - Puka Nacua
+  - Brock Bowers
+  - Jaxon Smith-Njigba
+
+bench:
+  - Joe Burrow
+  - Saquon Barkley
+  - Amon-Ra St. Brown
+  - Malik Nabers
+  - Trey McBride
+  - Drake London
+  - De'Von Achane
+
+# Teams nflverse has not published yet (late signings, trades):
+# overrides:
+#   Some Player: NYG

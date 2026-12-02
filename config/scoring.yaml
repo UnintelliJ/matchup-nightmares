@@ -1,0 +1,13 @@
+# Phase 1 defaults. The CLI reads this; library code takes plain arguments so
+# it stays testable without a config file on disk.
+
+positions: [WR, TE]
+scoring_column: fantasy_points_ppr
+report: receiving_summary
+
+house_line:
+  # Trailing N games played (not calendar weeks), carried across seasons.
+  window: 3
+
+train_seasons: [2018, 2019, 2020]
+test_seasons: [2021]

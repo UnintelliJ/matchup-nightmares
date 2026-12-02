@@ -1,0 +1,13 @@
+# Headless by default: the app is launched from a terminal or by the harness,
+# and a browser popping open on every restart is noise.
+# 8511, not Streamlit's default 8501, because another Streamlit app on this
+# machine already owns 8501. Two servers can bind it (one to localhost, one to
+# all interfaces) without erroring, and then which one answers is anyone's
+# guess — so this one takes a port of its own.
+[server]
+headless = true
+port = 8511
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false

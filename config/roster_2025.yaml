@@ -1,0 +1,43 @@
+# SAMPLE roster to replay against history. The team and lineup are made up
+# (well-known players, not a real league), so the commands in the README run
+# against something. Copy this file and edit it for your own team.
+#
+# QB, RB, WR and TE are all modelled. K and DST are not, and are omitted rather
+# than listed-and-ignored so the slot counts below describe exactly what is
+# being evaluated — 7 of 9 starting slots.
+#
+# `starters` is what was fielded, used as the comparison baseline.
+
+season: 2025
+team_name: Sample Squad   # fictional; the loader ignores it
+
+slots:
+  counts:
+    QB: 1
+    RB: 2
+    WR: 2
+    TE: 1
+  flex: 1
+  # QB is deliberately not flex-eligible — that is a superflex/2QB league rule,
+  # and in a standard league a QB in the flex would be an illegal lineup the
+  # optimiser would happily recommend.
+  flex_positions: [RB, WR, TE]
+
+starters:
+  - Jalen Hurts
+  - Saquon Barkley
+  - Bijan Robinson
+  - CeeDee Lamb
+  - Puka Nacua
+  - Brock Bowers
+  - Amon-Ra St. Brown
+
+bench:
+  - Lamar Jackson
+  - Derrick Henry
+  - Kyren Williams
+  - Jahmyr Gibbs
+  - Malik Nabers
+  - Garrett Wilson
+  - Trey McBride
+  - Drake London

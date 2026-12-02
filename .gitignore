@@ -1,0 +1,29 @@
+# ── Data: NEVER committed ──────────────────────────────────────────
+# PFF data is licensed for personal use only. Committing it — including
+# as a test fixture — would redistribute it. See docs/pff.md.
+data/
+# Weekly ESPN snapshots (data/snapshots/) stay local too: they hold league IDs
+# and other managers' team names, which are not this repo's to publish.
+runs/
+# Rosters synced from a real league are named after its teams; keep them local.
+config/roster_20[0-9][0-9]_*.yaml
+reports/
+*.parquet
+*.csv
+!tests/fixtures/*.csv
+
+# ── Environment ────────────────────────────────────────────────────
+# No trailing slash: .venv here is a SYMLINK to ~/.venvs/matchup_nightmares,
+# and `.venv/` would only match a real directory, leaving the symlink (which
+# holds a machine-specific absolute path) tracked.
+.venv
+__pycache__/
+*.py[cod]
+.env
+.python-version.local
+
+# ── Tooling ────────────────────────────────────────────────────────
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
