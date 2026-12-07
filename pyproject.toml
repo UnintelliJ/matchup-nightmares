@@ -1,7 +1,7 @@
 [project]
 name = "matchup-nightmares"
 version = "0.1.0"
-description = "Predict boom/bust weeks for NFL skill players against a market line"
+description = "Predict boom/bust weeks for NFL skill players against a baseline house line"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "pandas>=2.2",
