@@ -2,6 +2,10 @@
 
 Predict which NFL skill players will **boom** or **bust** in a given week — measured against a baseline line for their fantasy points, not against their raw point total. The baseline is a self-built "house line" (a trailing-form estimate); a real market line is a planned swap, not built yet.
 
+![Eight NFL players in 2026 week 6, each with the model's 10th to 90th percentile range, its projection and the actual score; six scores landed inside the range and two missed](docs/images/ranges-week6.gif)
+
+Week 6 shows the two highest projections at each position. The 78% is the share of 2,082 player-weeks (2026 weeks 1–6) whose actual score landed inside the range. These are the author's local results, replayed after the games; they need PFF exports that are not in this repo, so they cannot be reproduced from a clone.
+
 Where to look first:
 
 - `src/matchup_nightmares/features/base.py`: `DataContext`, an as-of view whose only accessor, `as_of(season, week)`, returns rows strictly before that kickoff. It backs the rookie-fallback median; the trailing features get the same guarantee from `shift(1)` then `rolling`.
